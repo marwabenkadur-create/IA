@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aura - La plateforme collaborative et espace de travail digital de nouvelle génération. Rapide, fluide et sécurisée.">
+    <title>Aura — L'espace de travail moderne pour les équipes créatives</title>
+    
+    <!-- Google Fonts: Outfit (Headings) & Inter (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar" id="main-navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo" id="nav-logo-link">
+                <!-- SVG Premium Logo -->
+                <svg class="logo-icon" width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="16" cy="16" r="14" stroke="url(#logo-grad)" stroke-width="3" />
+                    <circle cx="16" cy="16" r="7" fill="url(#logo-grad-inner)" />
+                    <defs>
+                        <linearGradient id="logo-grad" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+                            <stop offset="0%" stop-color="#6366f1" />
+                            <stop offset="100%" stop-color="#a855f7" />
+                        </linearGradient>
+                        <linearGradient id="logo-grad-inner" x1="8" y1="8" x2="24" y2="24" gradientUnits="userSpaceOnUse">
+                            <stop offset="0%" stop-color="#a855f7" />
+                            <stop offset="100%" stop-color="#ec4899" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <span class="logo-text">AURA</span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu-bar">
+                <a href="#features" class="nav-link" id="link-features">Fonctionnalités</a>
+                <a href="#about" class="nav-link" id="link-about">À propos</a>
+                <a href="#testimonials" class="nav-link" id="link-testimonials">Témoignages</a>
+                <a href="#faq" class="nav-link" id="link-faq">FAQ</a>
+                <a href="#contact" class="nav-link" id="link-contact">Contact</a>
+            </nav>
+            
+            <div class="nav-actions">
+                <a href="#contact" class="btn btn-secondary nav-action-btn-sec" id="btn-nav-login">Connexion</a>
+                <a href="#contact" class="btn btn-primary nav-action-btn" id="btn-nav-start">Essai gratuit</a>
+            </div>
+
+            <!-- Mobile Menu Toggle Button -->
+            <button class="mobile-toggle" id="mobile-menu-btn" aria-label="Ouvrir le menu de navigation" aria-expanded="false">
+                <span class="bar bar-top"></span>
+                <span class="bar bar-mid"></span>
+                <span class="bar bar-bot"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section" id="hero">
+            <div class="hero-bg-glow"></div>
+            <div class="container hero-container">
+                <div class="hero-content reveal-on-scroll">
+                    <div class="hero-badge-container">
+                        <span class="hero-badge">Nouveau : Aura 2.0 est disponible</span>
+                    </div>
+                    <h1 class="hero-title">L'espace de travail digital <span class="gradient-text">réinventé</span>.</h1>
+                    <p class="hero-subtitle">
+                        Concevez, gérez et accélérez les projets de votre équipe dans un environnement minimaliste, rapide comme l'éclair et conçu pour l'excellence.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-primary btn-large" id="hero-btn-primary">Démarrer gratuitement</a>
+                        <a href="#about" class="btn btn-secondary btn-large btn-video" id="hero-btn-secondary">
+                            <span>Découvrir Aura</span>
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M6 12L10 8L6 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-image-container reveal-on-scroll delay-200">
+                    <div class="hero-image-wrapper">
+                        <div class="hero-image-border"></div>
+                        <img src="assets/hero-visual.png" alt="Aura 3D Abstract Visual Interface" class="hero-image" id="hero-main-img">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features/Services Section -->
+        <section class="features-section" id="features">
+            <div class="container">
+                <div class="section-header reveal-on-scroll">
+                    <span class="section-subtitle">Fonctionnalités clés</span>
+                    <h2 class="section-title">Tout ce dont vous avez besoin pour exceller</h2>
+                    <p class="section-description">
+                        Une suite complète d'outils hautement intégrés pour gérer vos projets de bout en bout sans friction.
+                    </p>
+                </div>
+
+                <div class="features-grid">
+                    <!-- Card 1 -->
+                    <div class="feature-card reveal-on-scroll">
+                        <div class="card-glow"></div>
+                        <div class="feature-icon-wrapper">
+                            <!-- Lightning Icon -->
+                            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+                            </svg>
+                        </div>
+                        <h3 class="feature-card-title">Performance Ultime</h3>
+                        <p class="feature-card-desc">
+                            Une infrastructure optimisée pour un chargement et une réactivité instantanés, peu importe la taille du projet.
+                        </p>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="feature-card reveal-on-scroll">
+                        <div class="card-glow"></div>
+                        <div class="feature-icon-wrapper">
+                            <!-- Theme/Style Icon -->
+                            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+                                <circle cx="12" cy="12" r="4"/>
+                            </svg>
+                        </div>
+                        <h3 class="feature-card-title">Design Premium</h3>
+                        <p class="feature-card-desc">
+                            Une esthétique soignée, épurée et moderne, pensée pour réduire la fatigue mentale et stimuler la créativité.
+                        </p>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="feature-card reveal-on-scroll">
+                        <div class="card-glow"></div>
+                        <div class="feature-icon-wrapper">
+                            <!-- Analytics Icon -->
+                            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="18" y1="20" x2="18" y2="10"/>
+                                <line x1="12" y1="20" x2="12" y2="4"/>
+                                <line x1="6" y1="20" x2="6" y2="14"/>
+                            </svg>
+                        </div>
+                        <h3 class="feature-card-title">Analyses Avancées</h3>
+                        <p class="feature-card-desc">
+                            Visualisez la progression et l'efficacité de vos workflows grâce à des rapports clairs, précis et instantanés.
+                        </p>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="feature-card reveal-on-scroll">
+                        <div class="card-glow"></div>
+                        <div class="feature-icon-wrapper">
+                            <!-- Network Icon -->
+                            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10"/>
+                                <line x1="2" y1="12" x2="22" y2="12"/>
+                                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                            </svg>
+                        </div>
+                        <h3 class="feature-card-title">Cloud Global</h3>
+                        <p class="feature-card-desc">
+                            Vos données sont synchronisées en continu sur nos serveurs mondiaux pour une disponibilité totale, partout.
+                        </p>
+                    </div>
+
+                    <!-- Card 5 -->
+                    <div class="feature-card reveal-on-scroll">
+                        <div class="card-glow"></div>
+                        <div class="feature-icon-wrapper">
+                            <!-- Collaboration Icon -->
+                            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                                <circle cx="9" cy="7" r="4"/>
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                            </svg>
+                        </div>
+                        <h3 class="feature-card-title">Travail en Équipe</h3>
+                        <p class="feature-card-desc">
+                            Collaborez en temps réel avec vos partenaires. Commentez, assignez et validez ensemble sans aucun conflit de version.
+                        </p>
+                    </div>
+
+                    <!-- Card 6 -->
+                    <div class="feature-card reveal-on-scroll">
+                        <div class="card-glow"></div>
+                        <div class="feature-icon-wrapper">
+                            <!-- Security Icon -->
+                            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                            </svg>
+                        </div>
+                        <h3 class="feature-card-title">Sécurité Renforcée</h3>
+                        <p class="feature-card-desc">
+                            Chiffrement de bout en bout et protocoles de sécurité avancés pour protéger vos projets et la vie privée de vos clients.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about-section" id="about">
+            <div class="about-bg-gradient"></div>
+            <div class="container about-container">
+                <div class="about-content reveal-on-scroll">
+                    <span class="section-subtitle">À propos de nous</span>
+                    <h2 class="section-title">Nous concevons les outils de demain</h2>
+                    <p class="about-text">
+                        Chez Aura, nous sommes convaincus que les grands produits naissent de la simplicité. C'est pourquoi nous avons supprimé la complexité inutile pour créer une interface fluide qui libère le potentiel de vos équipes.
+                    </p>
+                    <p class="about-text">
+                        Chaque pixel, chaque transition et chaque ligne de code ont été pensés pour vous faire gagner de précieuses minutes chaque jour. Nous ne créons pas seulement un logiciel, nous créons un standard d'efficacité.
+                    </p>
+                    <div class="about-cta-container">
+                        <a href="#contact" class="btn btn-primary" id="about-btn-action">Rejoindre l'expérience</a>
+                    </div>
+                </div>
+                
+                <div class="about-stats-grid reveal-on-scroll delay-200">
+                    <div class="stat-card">
+                        <div class="stat-number gradient-text" id="stat-uptime">99.99%</div>
+                        <div class="stat-label">Disponibilité garantie</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number gradient-text" id="stat-latency">&lt; 15ms</div>
+                        <div class="stat-label">Temps de réponse global</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number gradient-text" id="stat-users">15k+</div>
+                        <div class="stat-label">Équipes productives</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number gradient-text" id="stat-speed">3x</div>
+                        <div class="stat-label">Vitesse de livraison de projet</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials-section" id="testimonials">
+            <div class="container">
+                <div class="section-header reveal-on-scroll">
+                    <span class="section-subtitle">Témoignages</span>
+                    <h2 class="section-title">Validé par les meilleurs</h2>
+                    <p class="section-description">
+                        Découvrez comment les plus grandes équipes de design et d'ingénierie transforment leurs idées en réalité avec Aura.
+                    </p>
+                </div>
+
+                <div class="testimonials-grid">
+                    <!-- Testimonial 1 -->
+                    <div class="testimonial-card reveal-on-scroll">
+                        <div class="rating">
+                            <!-- 5 Stars SVG -->
+                            <svg class="star-icon" viewBox="0 0 20 20" fill="currentColor"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                            <svg class="star-icon" viewBox="0 0 20 20" fill="currentColor"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                            <svg class="star-icon" viewBox="0 0 20 20" fill="currentColor"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                            <svg class="star-icon" viewBox="0 0 20 20" fill="currentColor"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                            <svg class="star-icon" viewBox="0 0 20 20" fill="currentColor"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                        </div>
+                        <p class="quote">
+                            "Aura a complètement transformé notre manière de collaborer. L'interface est si rapide et fluide qu'elle élimine toutes les frictions quotidiennes que nous rencontrions sur d'autres outils."
+                        </p>
+                        <div class="user-info">
+                            <div class="avatar gradient-avatar-1">SD</div>
+                            <div>
+                                <h4 class="user-name">Sarah Dupuis</h4>
+                                <p class="user-role">Directrice Design, Nova Studio</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 2 -->
+                    <div class="testimonial-card reveal-on-scroll delay-100">
+                        <div class="rating">
+                            <!-- 5 Stars SVG -->
+                            <svg class="star-icon" viewBox="0 0 20 20" fill="currentColor"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                            <svg class="star-icon" viewBox="0 0 20 20" fill="currentColor"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                            <svg class="star-icon" viewBox="0 0 20 20" fill="currentColor"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                            <svg class="star-icon" viewBox="0 0 20 20" fill="currentColor"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                            <svg class="star-icon" viewBox="0 0 20 20" fill="currentColor"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                        </div>
+                        <p class="quote">
+                            "En tant que développeur, j'apprécie la robustesse de l'API d'Aura et la vitesse d'exécution de la plateforme. La gestion des versions en temps réel fonctionne sans le moindre accroc."
+                        </p>
+                        <div class="user-info">
+                            <div class="avatar gradient-avatar-2">ML</div>
+                            <div>
+                                <h4 class="user-name">Marc Lemoine</h4>
+                                <p class="user-role">Lead Developer, Apex Corp</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 3 -->
+                    <div class="testimonial-card reveal-on-scroll delay-200">
+                        <div class="rating">
+                            <!-- 5 Stars SVG -->
+                            <svg class="star-icon" viewBox="0 0 20 20" fill="currentColor"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                            <svg class="star-icon" viewBox="0 0 20 20" fill="currentColor"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                            <svg class="star-icon" viewBox="0 0 20 20" fill="currentColor"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                            <svg class="star-icon" viewBox="0 0 20 20" fill="currentColor"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                            <svg class="star-icon" viewBox="0 0 20 20" fill="currentColor"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                        </div>
+                        <p class="quote">
+                            "Aura a unifié nos silos d'informations. Désormais, les chefs de projet, les designers et les clients partagent la même vision, ce qui a réduit nos délais de livraison de 40%."
+                        </p>
+                        <div class="user-info">
+                            <div class="avatar gradient-avatar-3">CP</div>
+                            <div>
+                                <h4 class="user-name">Clara Pinel</h4>
+                                <p class="user-role">Chef de Produit, Loom & Co</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq-section" id="faq">
+            <div class="container faq-container">
+                <div class="section-header reveal-on-scroll">
+                    <span class="section-subtitle">Aide & Support</span>
+                    <h2 class="section-title">Questions fréquentes</h2>
+                    <p class="section-description">
+                        Trouvez des réponses rapides aux interrogations les plus courantes sur le fonctionnement de la plateforme.
+                    </p>
+                </div>
+
+                <div class="faq-accordion reveal-on-scroll">
+                    <!-- Item 1 -->
+                    <div class="faq-item" id="faq-item-1">
+                        <button class="faq-trigger" aria-controls="faq-answer-1" aria-expanded="false" id="faq-btn-1">
+                            <span>Qu'est-ce qui rend Aura différent des autres outils ?</span>
+                            <span class="faq-icon-wrapper">
+                                <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <line x1="12" y1="5" x2="12" y2="19"></line>
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                </svg>
+                            </span>
+                        </button>
+                        <div class="faq-answer" id="faq-answer-1" aria-hidden="true">
+                            <div class="faq-answer-content">
+                                Aura combine une esthétique haut de gamme inspirée de l'écosystème Apple avec une infrastructure ultra-rapide similaire à l'API de Stripe. Notre objectif est de minimiser le temps passé à configurer vos outils afin que vous puissiez vous concentrer à 100% sur la création et l'exécution.
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 2 -->
+                    <div class="faq-item" id="faq-item-2">
+                        <button class="faq-trigger" aria-controls="faq-answer-2" aria-expanded="false" id="faq-btn-2">
+                            <span>Est-ce que je peux essayer Aura gratuitement ?</span>
+                            <span class="faq-icon-wrapper">
+                                <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <line x1="12" y1="5" x2="12" y2="19"></line>
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                </svg>
+                            </span>
+                        </button>
+                        <div class="faq-answer" id="faq-answer-2" aria-hidden="true">
+                            <div class="faq-answer-content">
+                                Oui ! Nous proposons un essai gratuit complet de 14 jours, sans carte de crédit requise. Cela vous donne accès à toutes les fonctionnalités premium pour tester la plateforme avec votre équipe en toute sérénité.
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 3 -->
+                    <div class="faq-item" id="faq-item-3">
+                        <button class="faq-trigger" aria-controls="faq-answer-3" aria-expanded="false" id="faq-btn-3">
+                            <span>Comment se passe la migration depuis mes anciens outils ?</span>
+                            <span class="faq-icon-wrapper">
+                                <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <line x1="12" y1="5" x2="12" y2="19"></line>
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                </svg>
+                            </span>
+                        </button>
+                        <div class="faq-answer" id="faq-answer-3" aria-hidden="true">
+                            <div class="faq-answer-content">
+                                Nous disposons d'importateurs en un clic pour la majorité des outils du marché (Notion, Trello, Asana, Jira). Le processus est entièrement automatisé et ne prend que quelques minutes. De plus, nos guides intégrés vous aident à prendre en main la plateforme immédiatement.
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 4 -->
+                    <div class="faq-item" id="faq-item-4">
+                        <button class="faq-trigger" aria-controls="faq-answer-4" aria-expanded="false" id="faq-btn-4">
+                            <span>Quels sont les protocoles de sécurité mis en place ?</span>
+                            <span class="faq-icon-wrapper">
+                                <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <line x1="12" y1="5" x2="12" y2="19"></line>
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                </svg>
+                            </span>
+                        </button>
+                        <div class="faq-answer" id="faq-answer-4" aria-hidden="true">
+                            <div class="faq-answer-content">
+                                La sécurité de vos données est notre priorité absolue. Nous utilisons un chiffrement AES-256 pour les données au repos et le protocole TLS 1.3 pour toutes les communications réseau. Nos serveurs respectent les normes de conformité les plus strictes (SOC 2, ISO 27001 et RGPD).
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 5 -->
+                    <div class="faq-item" id="faq-item-5">
+                        <button class="faq-trigger" aria-controls="faq-answer-5" aria-expanded="false" id="faq-btn-5">
+                            <span>Aura s'intègre-t-il avec d'autres services ?</span>
+                            <span class="faq-icon-wrapper">
+                                <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <line x1="12" y1="5" x2="12" y2="19"></line>
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                </svg>
+                            </span>
+                        </button>
+                        <div class="faq-answer" id="faq-answer-5" aria-hidden="true">
+                            <div class="faq-answer-content">
+                                Absolument. Aura s'intègre nativement avec GitHub, Figma, Slack, Google Drive, et propose une API REST complète ainsi que des webhooks pour connecter n'importe quel autre outil de votre flux de travail.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section" id="contact">
+            <div class="contact-bg-glow"></div>
+            <div class="container contact-container">
+                <div class="contact-info-block reveal-on-scroll">
+                    <span class="section-subtitle">Contact</span>
+                    <h2 class="section-title">Commençons à bâtir ensemble</h2>
+                    <p class="contact-description">
+                        Vous avez des questions sur nos abonnements entreprise ? Vous souhaitez planifier une démonstration sur mesure ? Notre équipe vous répond sous 2 heures.
+                    </p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-detail-item">
+                            <div class="detail-icon-wrapper">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                            </div>
+                            <div>
+                                <h4 class="detail-title">Adresse e-mail</h4>
+                                <a href="mailto:hello@aura-workspace.io" class="detail-link">hello@aura-workspace.io</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-detail-item">
+                            <div class="detail-icon-wrapper">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            </div>
+                            <div>
+                                <h4 class="detail-title">Téléphone</h4>
+                                <a href="tel:+33180456789" class="detail-link">+33 (0)1 80 45 67 89</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-detail-item">
+                            <div class="detail-icon-wrapper">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="10" r="3"/><path d="M12 21.7C17.3 17 20 13 20 10a8 8 0 1 0-16 0c0 3 2.7 7 8 11.7z"/></svg>
+                            </div>
+                            <div>
+                                <h4 class="detail-title">Studio Principal</h4>
+                                <span class="detail-text">75 Boulevard Haussmann, 75008 Paris, France</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-block reveal-on-scroll delay-200">
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="form-name">Nom complet</label>
+                                <input type="text" id="form-name" name="name" required placeholder="Jean Dupont">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="form-email">Adresse e-mail</label>
+                                <input type="email" id="form-email" name="email" required placeholder="jean.dupont@company.com">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="form-subject">Sujet de votre message</label>
+                                <input type="text" id="form-subject" name="subject" required placeholder="Demande de démo, partenariat...">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="form-message">Votre message</label>
+                                <textarea id="form-message" name="message" required rows="5" placeholder="Décrivez votre projet ou vos questions..."></textarea>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full" id="form-submit-btn">
+                            <span>Envoyer le message</span>
+                            <svg class="btn-spinner" viewBox="0 0 50 50" style="display: none; width: 20px; height: 20px; margin-left: 10px;">
+                                <circle cx="25" cy="25" r="20" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-dasharray="1, 150" stroke-dashoffset="0"></circle>
+                            </svg>
+                        </button>
+                        <div class="form-feedback" id="form-feedback" aria-live="polite"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="nav-logo" id="footer-logo-link">
+                    <!-- SVG Logo -->
+                    <svg class="logo-icon" width="28" height="28" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="16" cy="16" r="14" stroke="url(#footer-logo-grad)" stroke-width="3" />
+                        <circle cx="16" cy="16" r="7" fill="url(#footer-logo-grad-inner)" />
+                        <defs>
+                            <linearGradient id="footer-logo-grad" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+                                <stop offset="0%" stop-color="#6366f1" />
+                                <stop offset="100%" stop-color="#a855f7" />
+                            </linearGradient>
+                            <linearGradient id="footer-logo-grad-inner" x1="8" y1="8" x2="24" y2="24" gradientUnits="userSpaceOnUse">
+                                <stop offset="0%" stop-color="#a855f7" />
+                                <stop offset="100%" stop-color="#ec4899" />
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                    <span class="logo-text">AURA</span>
+                </a>
+                <p class="footer-desc">
+                    L'espace de travail fluide et haute performance conçu pour maximiser l'efficacité de vos équipes.
+                </p>
+                <div class="social-links">
+                    <a href="https://twitter.com" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Aura sur Twitter" id="social-tw">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+                    </a>
+                    <a href="https://github.com" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Aura sur GitHub" id="social-gh">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                    </a>
+                    <a href="https://linkedin.com" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Aura sur LinkedIn" id="social-in">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-links-col">
+                <h4 class="footer-title">Produit</h4>
+                <ul class="footer-links-list">
+                    <li><a href="#features" class="footer-link">Fonctionnalités</a></li>
+                    <li><a href="#" class="footer-link">Tarifs</a></li>
+                    <li><a href="#" class="footer-link">Mises à jour</a></li>
+                    <li><a href="#" class="footer-link">Intégrations</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links-col">
+                <h4 class="footer-title">Entreprise</h4>
+                <ul class="footer-links-list">
+                    <li><a href="#about" class="footer-link">À propos</a></li>
+                    <li><a href="#" class="footer-link">Blog</a></li>
+                    <li><a href="#" class="footer-link">Carrières</a></li>
+                    <li><a href="#" class="footer-link">Presse</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links-col">
+                <h4 class="footer-title">Ressources</h4>
+                <ul class="footer-links-list">
+                    <li><a href="#" class="footer-link">Documentation</a></li>
+                    <li><a href="#" class="footer-link">Centre d'aide</a></li>
+                    <li><a href="#" class="footer-link">Statut API</a></li>
+                    <li><a href="#" class="footer-link">Sécurité</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="container footer-bottom">
+            <p class="copyright">&copy; 2026 Aura Inc. Tous droits réservés.</p>
+            <div class="footer-bottom-links">
+                <a href="#" class="footer-bottom-link">Confidentialité</a>
+                <a href="#" class="footer-bottom-link">Conditions d'utilisation</a>
+                <a href="#" class="footer-bottom-link">Cookies</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom Script -->
+    <script src="main.js"></script>
+</body>
+</html>
